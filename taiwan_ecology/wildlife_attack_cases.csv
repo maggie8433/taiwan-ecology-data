@@ -1,0 +1,62 @@
+"id","case_id","animal_class_zh","animal_class_en","species_zh","species_en","conservation_level_zh","conservation_level_en","attack_cause_zh","attack_cause_en","final_outcome_zh","final_outcome_en","description_zh","description_en"
+1,"200711PA01",哺乳類,Mammal,穿山甲,Taiwanese Pangolin,II級,Level II Protected Species,犬,Dog,野放,Released,遊蕩犬隻攻擊。,Attacked by a free-roaming dog.
+2,"200913A01",鳥類,Bird,白腹秧雞,White-breasted Waterhen,一般類,General Wildlife,犬,Dog,死亡,Died,被犬隻攻擊。,Attacked by a dog.
+3,"201005CA01",哺乳類,Mammal,白鼻心,Masked Palm Civet,一般類,General Wildlife,犬,Dog,野放,Released,遭狗追擊。,Chased by a dog.
+4,"201214D01",鳥類,Bird,褐鷹鴞,Brown Hawk-Owl,II級,Level II Protected Species,貓,Cat,救援前死亡,Died Before Rescue,遭貓攻擊，左眼破裂，無法飛行。,Attacked by a cat; the left eye was ruptured and the bird was unable to fly.
+5,"201215PA01",哺乳類,Mammal,穿山甲,Taiwanese Pangolin,II級,Level II Protected Species,犬,Dog,死亡,Died,被狗追，右前肢、右後肢咬傷。,Chased by a dog; bite injuries to the right forelimb and right hindlimb.
+6,"210224A01",鳥類,Bird,棕三趾鶉,Barred Buttonquail,一般類,General Wildlife,貓,Cat,死亡,Died,被貓攻擊。,Attacked by a cat.
+7,"210304M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,安樂死,Euthanized,被四隻狗攻擊。,Attacked by four dogs.
+8,"210304D01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,救援前死亡,Died Before Rescue,被四隻狗攻擊之母羌的孩子。,Offspring of a female muntjac that was attacked by four dogs.
+9,"210516M01",哺乳類,Mammal,赤腹松鼠,Red-bellied Tree Squirrel,一般類,General Wildlife,犬,Dog,死亡,Died,狗叼來，人為飼養3天，2hr/餐(1ml)，排便、尿(+)，未開眼。,"Brought in by a dog; hand-reared for 3 days, fed 1 ml every 2 hours; defecation and urination present; eyes not yet open."
+10,"210524PA01",哺乳類,Mammal,穿山甲,Taiwanese Pangolin,II級,Level II Protected Species,犬,Dog,野放,Released,晚上，有狗在騷擾。,"At night, a dog was harassing the animal."
+11,"210615A01",鳥類,Bird,南亞夜鷹,Savanna Nightjar,一般類,General Wildlife,貓,Cat,野放,Released,從貓口中救下，翅可能受傷。,Rescued from a cats mouth; the wing may have been injured.
+12,"210722R01",兩棲爬蟲,Amphibian/Reptile,南蛇,Rat Snake,一般類,General Wildlife,犬,Dog,安樂死,Euthanized,被狗咬，被咬後還能移動反擊。,Bitten by a dog; it could still move and retaliate after being bitten.
+13,"210810A01",鳥類,Bird,珠頸斑鳩,Spotted Dove,一般類,General Wildlife,貓,Cat,死亡,Died,貓咬住，被人喊後鬆口，鳥倒地，屁股、左側翅膀有傷，清理傷口後送來。,A cat held the bird in its mouth and released it after being shouted at; the bird fell to the ground with injuries to the rump and left wing and was brought in after wound cleaning.
+14,"210815M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,安樂死,Euthanized,目睹2隻黑狗追逐山羌，犬隻已被趕跑，山羌受傷。,Two black dogs were seen chasing the muntjac; the dogs were driven away and the muntjac was injured.
+15,"210818CA01",哺乳類,Mammal,白鼻心,Masked Palm Civet,一般類,General Wildlife,犬,Dog,安樂死,Euthanized,白鼻心在住家庭院發現，疑似犬隻攻擊。,Found in a residential yard; suspected dog attack.
+16,"210901PA01",哺乳類,Mammal,穿山甲,Taiwanese Pangolin,II級,Level II Protected Species,犬,Dog,死亡,Died,被狗攻擊後挖洞躲起來。,Dug a hole to hide after being attacked by a dog.
+17,"211006PA01",哺乳類,Mammal,穿山甲,Taiwanese Pangolin,II級,Level II Protected Species,犬,Dog,野放,Released,,
+18,"211018A01",鳥類,Bird,竹雞,Taiwan Bamboo Partridge,一般類,General Wildlife,犬,Dog,死亡,Died,發現被自家狗咬。,Found after being bitten by the household dog.
+19,"211103M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,安樂死,Euthanized,狗攻擊，坐臥地面虛弱。,Dog attack; found sitting/lying on the ground in a weak condition.
+20,"211125M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,死亡,Died,躲在草叢，靠近無法移動，哀鳴。,Hiding in grass; unable to move when approached and crying out.
+21,"220129D01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,救援前死亡,Died Before Rescue,發現犬攻擊。,A dog attack was observed.
+22,"220215A01",鳥類,Bird,珠頸斑鳩,Spotted Dove,一般類,General Wildlife,貓,Cat,死亡,Died,被貓追，倒地，行動困難，虛弱。,"Chased by a cat; collapsed, had difficulty moving, and was weak."
+23,"220308A01",鳥類,Bird,紅鳩,Red Collared Dove,一般類,General Wildlife,貓,Cat,安樂死,Euthanized,貓咬，驚嚇，仍可飛行。,Bitten by a cat; frightened but still able to fly.
+24,"220411A01",鳥類,Bird,環頸雉,Ring-necked Pheasant,II級,Level II Protected Species,貓,Cat,死亡,Died,親鳥遭貓攻擊死亡，遺留12蛋。,"Parent bird was killed by a cat, leaving 12 eggs."
+25,"220422A01",鳥類,Bird,珠頸斑鳩,Spotted Dove,一般類,General Wildlife,貓,Cat,野放,Released,野貓從巢中叼走，民眾把鳥從貓嘴裡搶回來，貓咬著鳥的左翅。,A feral cat took the bird from its nest; a member of the public recovered it from the cats mouth. The cat had bitten the birds left wing.
+26,"220427M01",哺乳類,Mammal,赤腹松鼠,Red-bellied Tree Squirrel,一般類,General Wildlife,貓,Cat,野放,Released,被貓咬回住宅，已飼養2餐。,Brought home after being bitten by a cat; had already been fed two meals.
+27,"220509D01",鳥類,Bird,夜鷺,Black-crowned Night Heron,一般類,General Wildlife,貓,Cat,救援前死亡,Died Before Rescue,倒臥路邊，跛行，精神差。,"Found lying by the roadside, limping and in poor condition."
+28,"220509RA01",鳥類,Bird,領角鴞,Collared Scops Owl,II級,Level II Protected Species,貓,Cat,野放,Released,貓叼來，初看無外傷，精神正常，有餵一點雞肉。,"Brought in by a cat; initially no external injuries were seen, condition was normal, and a small amount of chicken was fed."
+29,"220511D01",鳥類,Bird,紅冠水雞,Common Moorhen,一般類,General Wildlife,貓,Cat,救援前死亡,Died Before Rescue,貓叼來，10號晚上精神好，餵一點雞飼料，11號早上萎靡不叫不動。,"Brought in by a cat; alert on the evening of the 10th and given some chicken feed; lethargic, silent, and immobile on the morning of the 11th."
+30,"220519A01",鳥類,Bird,黃頭鷺,Cattle Egret,一般類,General Wildlife,貓,Cat,安樂死,Euthanized,飛不起來也站不起來，最近天氣較差，拾獲地有貓活動，未看到。,"Unable to fly or stand; weather had recently been poor and cats were active at the location, though no attack was witnessed."
+31,"220520M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,野放,Released,家犬咬回，落單，觀察一天未發現親獸。,"Brought back after being bitten by a household dog; found alone, and no parent was seen after one day of observation."
+32,"220611M01",哺乳類,Mammal,臺灣野兔,Formosan Hare,一般類,General Wildlife,貓,Cat,安樂死,Euthanized,被貓咬傷。根據民眾所述，看見受傷小兔子在自家果園，果園內也有流浪貓出入。,"Injured by a cat. According to the reporter, the injured young hare was seen in a home orchard where stray cats were also present."
+33,"220709A03",鳥類,Bird,麻雀,Eurasian Tree Sparrow,一般類,General Wildlife,貓,Cat,死亡,Died,疑似貓咬,Suspected cat bite.
+34,"220717D01",哺乳類,Mammal,臺灣獼猴,Formosan Macaque,一般類,General Wildlife,犬,Dog,救援前死亡,Died Before Rescue,身上有咬痕。由台東市班比動物醫院轉交，無其他資料。,Bite marks were present on the body. Transferred from Bambi Animal Hospital in Taitung City; no other information was available.
+35,"220729PA01",哺乳類,Mammal,穿山甲,Taiwanese Pangolin,II級,Level II Protected Species,犬,Dog,死亡,Died,被狗咬。,Bitten by a dog.
+36,"220730A01",鳥類,Bird,烏頭翁,Styans Bulbul,II級,Level II Protected Species,貓,Cat,野放,Released,約十點左右，飛進2樓陽台，被貓咪咬住，搶下後放置，左翅可能有傷。,"At around 10 oclock, it flew onto a second-floor balcony and was caught by a cat. After being taken from the cat and set down, the left wing appeared possibly injured."
+37,"220807D01",哺乳類,Mammal,鼬獾,Formosan Ferret-Badger,一般類,General Wildlife,犬,Dog,救援前死亡,Died Before Rescue,白天發現，會咬人，遭犬隻咬死。,Found during the day; prone to biting people; killed by a dog.
+38,"220815A02",鳥類,Bird,栗小鷺,Yellow Bittern,一般類,General Wildlife,貓,Cat,死亡,Died,腳部受傷，翅膀可拍動，無法移動「疑似貓咬」。民眾發現腳部受傷無法站立，翅膀可拍動，但無法移動，「高度懷疑貓咬」。,"Leg injured; wings could flap but the bird could not move, with a suspected cat bite. The reporter found it unable to stand; wings could flap but it could not move; cat bite was highly suspected."
+39,"220821A02",鳥類,Bird,紅鳩,Red Collared Dove,一般類,General Wildlife,貓,Cat,死亡,Died,野貓主動叼進家門口。民眾發現腳部受傷無法站立，翅膀可拍動但無法移動，「高度懷疑貓咬」。,"A feral cat carried it to the entrance of a home. The reporter found a leg injury; it could not stand, its wings could flap but it could not move; cat bite was highly suspected."
+40,"220831A01",鳥類,Bird,五色鳥,Taiwan Barbet,一般類,General Wildlife,貓,Cat,死亡,Died,貓抓，叼進家。,Caught by a cat and carried into the home.
+41,"220807D01",哺乳類,Mammal,白鼻心,Masked Palm Civet,一般類,General Wildlife,犬,Dog,救援前死亡,Died Before Rescue,,
+42,"221202A01",鳥類,Bird,珠頸斑鳩,Spotted Dove,一般類,General Wildlife,貓,Cat,死亡,Died,家裡的貓會自由進出屋內屋外。發現時屋內有兩隻鳥，一隻已死亡，另一隻頸部皮膚被劃開但尚未死亡。,"The household cat could move freely indoors and outdoors. Two birds were found inside; one had died, while the other had an open wound on the neck but was still alive."
+43,"221212M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,安樂死,Euthanized,發現時山羌卡在鐵絲圍籬上，就從頭將上半身推出。,"When found, the muntjac was caught on a wire fence and had pushed the upper half of its body through head-first."
+44,"221216D01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,救援前死亡,Died Before Rescue,家犬咬回。動物原本還活著，但救援前死亡。,Brought back after being bitten by a household dog. The animal was initially alive but died before rescue.
+45,"230104M01",哺乳類,Mammal,臺灣野豬,Taiwan Wild Boar,一般類,General Wildlife,犬,Dog,死亡,Died,山豬闖入自家菜園，遭4-5隻犬圍攻咬傷倒地。,"A wild boar entered a home vegetable garden and was surrounded and bitten by four to five dogs, causing it to collapse."
+46,"230112D01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,救援前死亡,Died Before Rescue,遭流浪狗追咬。,Chased and bitten by a stray dog.
+47,"230304M02",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,犬,Dog,安樂死,Euthanized,右後腳骨折，有給飼料，不知道有沒有吃，後來一直都躺著。,"Right hind leg fractured; food was provided but it was unknown whether the animal ate, and it later remained lying down."
+48,"230309A02",鳥類-其他,Bird - Other,環頸雉,Ring-necked Pheasant,II級,Level II Protected Species,,,安樂死,Euthanized,屁股脫毛，流浪犬貓多，倒在路上不會動，反應微弱，AM10:10上車後站起來，靜置到14:00正常便，14:40血便。,Feather loss around the rump; many stray dogs and cats were present. Found immobile on the road with weak responses. Stood after boarding at 10:10 AM; normal stool by 14:00 and bloody stool at 14:40.
+49,"230310A01",鳥類-其他,Bird - Other,紅鳩,Red Collared Dove,一般類,General Wildlife,狗,Dog,野放,Released,在馬路上，看到狗有咬牠，但不知道有沒有受傷，靠近不會飛。,"On the road; a dog was seen biting it, but injury status was unknown. It did not fly away when approached."
+50,"230315M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,狗,Dog,處理中,Under Treatment,聽到狗叫，出來趕走狗，發現山羌，捕抓時掙扎，口部出血，可站，給菜。,"After hearing dogs barking, the dogs were driven away and a muntjac was found. It struggled during capture, had bleeding from the mouth, could stand, and was given vegetables."
+51,"230319M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,狗,Dog,安樂死,Euthanized,被狗追趕後捕捉，放至廁所。,Captured after being chased by a dog and placed in a restroom.
+52,"230321D01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,狗,Dog,死亡,Died,屁股受傷，被網子困住。,Injury to the rump; trapped in a net.
+53,"230325CA01",哺乳類,Mammal,麝香貓,Small Indian Civet,II級,Level II Protected Species,狗,Dog,死亡,Died,被流浪狗攻擊在院子裡面。,Attacked by a stray dog in a yard.
+54,"230403A01",鳥類-其他,Bird - Other,綠繡眼,Japanese White-eye,一般類,General Wildlife,貓,Cat,死亡,Died,野貓叼回放置在門口。,A feral cat carried it back and left it at the doorway.
+55,"230425A04",鳥類-其他,Bird - Other,麻雀,Eurasian Tree Sparrow,一般類,General Wildlife,貓,Cat,安樂死,Euthanized,飛入家中，被貓咬。,Flew into a home and was bitten by a cat.
+56,"230506CA01",哺乳類,Mammal,白鼻心,Masked Palm Civet,一般類,General Wildlife,狗,Dog,死亡,Died,在馬路上，可能被狗咬，有受傷。,Found on the road; possibly bitten by a dog and injured.
+57,"230508M01",哺乳類,Mammal,赤腹松鼠,Red-bellied Tree Squirrel,一般類,General Wildlife,貓,Cat,安樂死,Euthanized,"5/7 10:00 看見貓攻擊。5/8 08:00看見倒在那，送到野灣。",A cat attack was seen at 10:00 on 5/7. At 08:00 on 5/8 the animal was found collapsed there and was sent to WildOne.
+58,"230510A02",鳥類-其他,Bird - Other,家燕,Barn Swallow,一般類,General Wildlife,貓,Cat,死亡,Died,"5/9晚上通報，看到被貓咬。",Reported on the evening of 5/9 after being seen bitten by a cat.
+59,"230516D01",哺乳類,Mammal,白鼻心,Masked Palm Civet,一般類,General Wildlife,狗,Dog,救援前死亡,Died Before Rescue,學生於上學途中發現路邊已死亡個體。,A student found the animal already dead by the roadside while on the way to school.
+60,"230522M01",哺乳類,Mammal,山羌,Reevess Muntjac,一般類,General Wildlife,狗,Dog,處理中,Under Treatment,"5/19民眾在金峰鄉路邊樹叢聽到有動物叫聲，進去發現有狗追逐並咬到山羌腿，後來救起山羌後，5/20送至中華動物醫院。中華動物醫院檢查有骨折，目前有先外固定處理。","On 5/19, a member of the public heard an animal calling from roadside bushes in Jinfeng Township and found dogs chasing and biting a muntjacs leg. After rescue, the muntjac was sent to Zhonghua Animal Hospital on 5/20. Examination found a fracture, which was initially treated with external fixation."
+61,"230522A01",鳥類-其他,Bird - Other,麻雀,Eurasian Tree Sparrow,一般類,General Wildlife,貓,Cat,安樂死,Euthanized,「貓咪叼回。晚上餵了兩隻飛蟻（可能8.9點了），早上餵了兩隻蜘蛛（小小的那種）還有蒼蠅，大約是10點左右」。,"The cat carried it back. In the evening it was fed two flying ants (possibly around 8–9 PM); in the morning it was fed two small spiders and a fly, at around 10 AM."
