@@ -1,0 +1,24 @@
+"id","city_name_en","city_name_zh","population","estimated_stray_dogs","stray_dogs_per_100_people"
+1,New Taipei City,新北市,4041120,9982,0.250
+2,Taipei City,臺北市,2511886,1908,0.080
+3,Taichung City,臺中市,2845909,8542,0.300
+4,Tainan City,臺南市,1859946,19990,1.070
+5,Kaohsiung City,高雄市,2737941,10200,0.370
+6,Taoyuan City,桃園市,2317445,7893,0.340
+7,Yilan County,宜蘭縣,449890,1630,0.360
+8,Hsinchu County,新竹縣,589289,2396,0.410
+9,Miaoli County,苗栗縣,534575,7403,1.380
+10,Changhua County,彰化縣,1239048,9313,0.750
+11,Nantou County,南投縣,477094,9644,2.020
+12,Yunlin County,雲林縣,659468,4934,0.750
+13,Chiayi County,嘉義縣,484560,16944,3.500
+14,Pingtung County,屏東縣,794997,10024,1.260
+15,Taitung County,臺東縣,211544,8551,4.040
+16,Hualien County,花蓮縣,317489,6983,2.200
+17,Penghu County,澎湖縣,107739,520,0.480
+18,Keelung City,基隆市,362255,3112,0.860
+19,Hsinchu City,新竹市,456475,516,0.110
+20,Chiayi City,嘉義市,263584,906,0.340
+21,Kinmen County,金門縣,144149,167,0.120
+22,Lienchiang County,連江縣,14039,26,0.190
+23,Taiwan,全國,23420442,141584,0.605
